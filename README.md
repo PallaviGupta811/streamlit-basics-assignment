@@ -1,2 +1,2 @@
 # streamlit-basics-assignment
-This app shows sales data using Streamlit with a category filter and chart visualization.
+This is a simple Streamlit app that displays product sales data and allows filtering by category with a chart visualization.
